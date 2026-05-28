@@ -1,0 +1,343 @@
+[2026-05-28 12:51:51]
+                [INFO]
+                [c.b.BookLibraryManagementApplication]
+                - Starting BookLibraryManagementApplication using Java 17.0.12 with PID 18132 (D:\Java Web Service\Session13\BookLibraryManagement\build\classes\java\main started by User in D:\Java Web Service\Session13\BookLibraryManagement)
+[2026-05-28 12:51:51]
+                [DEBUG]
+                [c.b.BookLibraryManagementApplication]
+                - Running with Spring Boot v3.5.3, Spring v6.2.8
+[2026-05-28 12:51:51]
+                [INFO]
+                [c.b.BookLibraryManagementApplication]
+                - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 12:51:52]
+                [INFO]
+                [o.s.d.r.c.RepositoryConfigurationDelegate]
+                - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 12:51:52]
+                [INFO]
+                [o.s.d.r.c.RepositoryConfigurationDelegate]
+                - Finished Spring Data repository scanning in 92 ms. Found 1 JPA repository interface.
+[2026-05-28 12:51:53]
+                [INFO]
+                [o.s.b.w.e.tomcat.TomcatWebServer]
+                - Tomcat initialized with port 8080 (http)
+[2026-05-28 12:51:54]
+                [INFO]
+                [o.a.coyote.http11.Http11NioProtocol]
+                - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:51:54]
+                [INFO]
+                [o.a.catalina.core.StandardService]
+                - Starting service [Tomcat]
+[2026-05-28 12:51:54]
+                [INFO]
+                [o.a.catalina.core.StandardEngine]
+                - Starting Servlet engine: [Apache Tomcat/10.1.42]
+[2026-05-28 12:51:54]
+                [INFO]
+                [o.a.c.c.C.[Tomcat].[localhost].[/]]
+                - Initializing Spring embedded WebApplicationContext
+[2026-05-28 12:51:54]
+                [INFO]
+                [o.s.b.w.s.c.ServletWebServerApplicationContext]
+                - Root WebApplicationContext: initialization completed in 2873 ms
+[2026-05-28 12:51:54]
+                [INFO]
+                [o.h.jpa.internal.util.LogHelper]
+                - HHH000204: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 12:51:54]
+                [INFO]
+                [org.hibernate.Version]
+                - HHH000412: Hibernate ORM core version 6.6.18.Final
+[2026-05-28 12:51:54]
+                [INFO]
+                [o.h.c.i.RegionFactoryInitiator]
+                - HHH000026: Second-level cache disabled
+[2026-05-28 12:51:55]
+                [INFO]
+                [o.s.o.j.p.SpringPersistenceUnitInfo]
+                - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 12:51:55]
+                [INFO]
+                [com.zaxxer.hikari.HikariDataSource]
+                - HikariPool-1 - Starting...
+[2026-05-28 12:51:56]
+                [INFO]
+                [com.zaxxer.hikari.pool.HikariPool]
+                - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1450ffa3
+[2026-05-28 12:51:56]
+                [INFO]
+                [com.zaxxer.hikari.HikariDataSource]
+                - HikariPool-1 - Start completed.
+[2026-05-28 12:51:56]
+                [INFO]
+                [o.hibernate.orm.connections.pooling]
+                - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-05-28 12:51:57]
+                [INFO]
+                [o.h.e.t.j.p.i.JtaPlatformInitiator]
+                - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 12:51:58]
+                [INFO]
+                [o.s.o.j.LocalContainerEntityManagerFactoryBean]
+                - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:51:59]
+                [WARN]
+                [o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration]
+                - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 12:51:59]
+                [INFO]
+                [o.a.coyote.http11.Http11NioProtocol]
+                - Starting ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:51:59]
+                [INFO]
+                [o.s.b.w.e.tomcat.TomcatWebServer]
+                - Tomcat started on port 8080 (http) with context path '/'
+[2026-05-28 12:51:59]
+                [INFO]
+                [c.b.BookLibraryManagementApplication]
+                - Started BookLibraryManagementApplication in 10.269 seconds (process running for 12.301)
+[2026-05-28 12:54:52]
+                [INFO]
+                [o.a.c.c.C.[Tomcat].[localhost].[/]]
+                - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[2026-05-28 12:54:52]
+                [INFO]
+                [o.s.web.servlet.DispatcherServlet]
+                - Initializing Servlet 'dispatcherServlet'
+[2026-05-28 12:54:52]
+                [INFO]
+                [o.s.web.servlet.DispatcherServlet]
+                - Completed initialization in 1 ms
+[2026-05-28 12:54:52]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: createBook | Args: [Book(id=null, title=Spring Boot, author=Rod Johnson, category=Programming, quantity=15)]
+[2026-05-28 12:54:52]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Creating book: Book(id=null, title=Spring Boot, author=Rod Johnson, category=Programming, quantity=15)
+[2026-05-28 12:54:52]
+                [INFO]
+                [c.b.service.BookService]
+                - Book created with id 1
+[2026-05-28 12:54:52]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: createBook | Return: Book(id=1, title=Spring Boot, author=Rod Johnson, category=Programming, quantity=15)
+[2026-05-28 12:55:39]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: getAllBooks | Args: []
+[2026-05-28 12:55:39]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting all books
+[2026-05-28 12:55:39]
+                [INFO]
+                [c.b.service.BookService]
+                - Fetched 1 books
+[2026-05-28 12:55:39]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: getAllBooks | Return: [Book(id=1, title=Spring Boot, author=Rod Johnson, category=Programming, quantity=15)]
+[2026-05-28 12:56:01]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: getBookById | Args: [1]
+[2026-05-28 12:56:01]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 1
+[2026-05-28 12:56:01]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: getBookById | Return: Book(id=1, title=Spring Boot, author=Rod Johnson, category=Programming, quantity=15)
+[2026-05-28 12:56:47]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: getBookById | Args: [999]
+[2026-05-28 12:56:47]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 999
+[2026-05-28 12:56:47]
+                [ERROR]
+                [c.b.service.BookService]
+                - Book not found: 999
+[2026-05-28 12:56:47]
+                [ERROR]
+                [c.b.aspect.BookServiceAspect]
+                - Method: getBookById | Error: Book not found with id: 999
+[2026-05-28 12:57:26]
+                [WARN]
+                [o.s.w.s.m.s.DefaultHandlerExceptionResolver]
+                - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+[2026-05-28 12:57:32]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: updateBook | Args: [1, Book(id=null, title=Advanced Java, author=Oracle, category=Backend, quantity=20)]
+[2026-05-28 12:57:32]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 1
+[2026-05-28 12:57:32]
+                [INFO]
+                [c.b.service.BookService]
+                - Book updated id=1
+[2026-05-28 12:57:32]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: updateBook | Return: Book(id=1, title=Advanced Java, author=Oracle, category=Backend, quantity=20)
+[2026-05-28 12:58:13]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: updateBook | Args: [1, Book(id=null, title=Advanced Java, author=Oracle, category=Backend, quantity=20)]
+[2026-05-28 12:58:13]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 1
+[2026-05-28 12:58:13]
+                [INFO]
+                [c.b.service.BookService]
+                - Book updated id=1
+[2026-05-28 12:58:13]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: updateBook | Return: Book(id=1, title=Advanced Java, author=Oracle, category=Backend, quantity=20)
+[2026-05-28 12:59:04]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: updateBook | Args: [999, Book(id=null, title=ABC, author=XYZ, category=IT, quantity=5)]
+[2026-05-28 12:59:04]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 999
+[2026-05-28 12:59:04]
+                [ERROR]
+                [c.b.service.BookService]
+                - Book not found: 999
+[2026-05-28 12:59:04]
+                [ERROR]
+                [c.b.aspect.BookServiceAspect]
+                - Method: updateBook | Error: Book not found with id: 999
+[2026-05-28 12:59:46]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: patchBook | Args: [1, {quantity=50}]
+[2026-05-28 12:59:46]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 1
+[2026-05-28 12:59:46]
+                [INFO]
+                [c.b.service.BookService]
+                - Book patched id=1
+[2026-05-28 12:59:46]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: patchBook | Return: Book(id=1, title=Advanced Java, author=Oracle, category=Backend, quantity=50)
+[2026-05-28 13:00:20]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: patchBook | Args: [999, {quantity=100}]
+[2026-05-28 13:00:20]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 999
+[2026-05-28 13:00:20]
+                [ERROR]
+                [c.b.service.BookService]
+                - Book not found: 999
+[2026-05-28 13:00:20]
+                [ERROR]
+                [c.b.aspect.BookServiceAspect]
+                - Method: patchBook | Error: Book not found with id: 999
+[2026-05-28 13:00:43]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: deleteBook | Args: [1]
+[2026-05-28 13:00:43]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 1
+[2026-05-28 13:00:43]
+                [INFO]
+                [c.b.service.BookService]
+                - Deleted book id=1
+[2026-05-28 13:00:43]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: deleteBook | Return: null
+[2026-05-28 13:01:26]
+                [INFO]
+                [c.b.aspect.BookServiceAspect]
+                - Method: deleteBook | Args: [999]
+[2026-05-28 13:01:26]
+                [DEBUG]
+                [c.b.service.BookService]
+                - Getting book by id: 999
+[2026-05-28 13:01:26]
+                [ERROR]
+                [c.b.service.BookService]
+                - Book not found: 999
+[2026-05-28 13:01:26]
+                [ERROR]
+                [c.b.aspect.BookServiceAspect]
+                - Method: deleteBook | Error: Book not found with id: 999
+[2026-05-28 13:05:11]
+                [INFO]
+                [o.s.b.w.e.tomcat.GracefulShutdown]
+                - Commencing graceful shutdown. Waiting for active requests to complete
+[2026-05-28 13:05:12]
+                [INFO]
+                [o.s.b.w.e.tomcat.GracefulShutdown]
+                - Graceful shutdown complete
+[2026-05-28 13:05:12]
+                [INFO]
+                [o.s.o.j.LocalContainerEntityManagerFactoryBean]
+                - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 13:05:12]
+                [INFO]
+                [com.zaxxer.hikari.HikariDataSource]
+                - HikariPool-1 - Shutdown initiated...
+[2026-05-28 13:05:12]
+                [INFO]
+                [com.zaxxer.hikari.HikariDataSource]
+                - HikariPool-1 - Shutdown completed.
+[2026-05-28 13:06:54]
+                [INFO]
+                [c.b.controller.BookControllerTest]
+                - Starting BookControllerTest using Java 17.0.12 with PID 27908 (started by User in D:\Java Web Service\Session13\BookLibraryManagement)
+[2026-05-28 13:06:54]
+                [DEBUG]
+                [c.b.controller.BookControllerTest]
+                - Running with Spring Boot v3.5.3, Spring v6.2.8
+[2026-05-28 13:06:54]
+                [INFO]
+                [c.b.controller.BookControllerTest]
+                - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 13:06:58]
+                [INFO]
+                [o.s.b.t.m.w.SpringBootMockServletContext]
+                - Initializing Spring TestDispatcherServlet ''
+[2026-05-28 13:06:58]
+                [INFO]
+                [o.s.t.w.s.TestDispatcherServlet]
+                - Initializing Servlet ''
+[2026-05-28 13:06:58]
+                [INFO]
+                [o.s.t.w.s.TestDispatcherServlet]
+                - Completed initialization in 4 ms
+[2026-05-28 13:06:58]
+                [INFO]
+                [c.b.controller.BookControllerTest]
+                - Started BookControllerTest in 4.329 seconds (process running for 6.86)
